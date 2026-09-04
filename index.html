@@ -1,32 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/profile.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Kanit&display=swap" rel="stylesheet">
-    <link rel="apple-touch-icon" sizes="180x180" href="favicon_img/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon_img/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon_img/favicon-16x16.png">
-    <link rel="manifest" href="favicon_img/site.webmanifest">
-    <title>Nonbangkok:Profile👤</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kittitouch Thipmontha is a software builder and Computer Engineering student with a background in competitive programming.">
+  <meta name="theme-color" content="#07100d">
+  <meta property="og:title" content="Kittitouch Thipmontha — Software Builder">
+  <meta property="og:description" content="Developer tools, systems, AI experiments, and competitive programming.">
+  <meta property="og:image" content="pictures/avatar.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon_img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon_img/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon_img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/profile.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+  <title>Nonbangkok — Software Builder</title>
 </head>
 <body>
-    <div style="margin: 0 auto;">
-        <div class="bord shadow cen" style="margin-bottom: 10px;">
-            <img class="shadow" src="pictures/profile.jpg" alt="Nonbangkok">
-            <h1 id="text" class="font cen big">Nonbangkok</h1>
-            <h3 class="font cen">Kittitouch Thipmontha</h3>
-            <ul>
-                <li class="font left scale">BM SMTP14 DPST5 CET2</li>
-                <li class="font left scale">TOI20 & TOI21 🥉</li>
-                <li class="font left scale">Computer Engineering Student</li>
-                <li class="font left scale">CP & AI & BC</li>
-            </ul>
-        </div>
-        <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/4HgsPAX3MmMgIT60hJ4W4U?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-    </div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav shell-width" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Nonbangkok, back to home"><b>nonbangkok</b>@digital-lab<span>:~$</span></a>
+      <div class="nav-links"><a href="#work">./work</a><a href="#experience">./experience</a><a href="#education">./education</a><a href="#contact">./contact</a></div>
+      <span class="location" aria-label="Bangkok, Thailand, UTC plus 7">BKK · UTC+7</span>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero shell-width" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid-lines" aria-hidden="true"></div>
+      <div class="hero-copy reveal">
+        <p class="command-line"><span class="prompt">nonbangkok@lab</span><span class="path">:~</span>$ <span data-type-text>./hello_world.sh</span></p>
+        <h1 id="hero-title">I build software<br>and solve <em>hard problems.</em></h1>
+        <p class="hero-summary">I'm Kittitouch Thipmontha, a Computer Engineering student building developer tools, intelligent systems, and useful experiments—with a foundation in competitive programming.</p>
+        <div class="hero-actions"><a class="terminal-button primary" href="#work">$ cd ./work ↘</a><a class="terminal-button" href="#contact">$ ./contact.sh</a></div>
+      </div>
+      <div class="profile-terminal reveal" data-profile-interaction="drag" role="button" tabindex="0" aria-pressed="false" aria-label="Profile terminal. Click to select, drag the entire terminal, or use arrow keys to reposition it.">
+        <div class="terminal-chrome" aria-hidden="true"><i class="dot red"></i><i class="dot yellow"></i><i class="dot green"></i><span>inspect --profile</span></div>
+        <div class="profile-image-wrap"><img src="pictures/avatar.jpg" alt="Illustrated green-haired character wearing golden armor and making a peace sign" width="1200" height="1128"><span class="scan-line" aria-hidden="true"></span></div>
+        <div class="profile-meta" aria-hidden="true"><span>STATUS: BUILDING</span><span>LOCATION: TH</span><span>MODE: CURIOUS</span></div>
+      </div>
+    </section>
+
+    <div class="identity-strip"><div class="shell-width identity-grid">
+      <div><strong>Software Builder</strong><span>developer tools & systems</span></div><div><strong>CP @ Chula</strong><span>student mode: on</span></div><div><strong>TOI 20 · 21</strong><span>bronze medalist</span></div><div><strong>∞ Curiosity</strong><span>still compiling</span></div>
+    </div></div>
+
+    <section class="section shell-width" id="work" aria-labelledby="work-title">
+      <div class="section-heading reveal"><div><p class="command-line"><span class="prompt">$</span> ls <span class="path">~/selected-work</span></p><h2 id="work-title">Things I've built.</h2></div><p>Tools and experiments made to understand systems, solve real problems, and make complex things easier to use.</p></div>
+      <div class="project-grid">
+        <a class="project-card featured reveal" href="https://github.com/Nonbangkok/Codite" target="_blank" rel="noopener noreferrer"><span class="project-index">01</span><div><p class="project-topline">FEATURED / RUST <span>↗</span></p><h3>Codite</h3><p>A multi-language codebase visualizer that turns complex repositories into understandable graphs.</p><ul class="tags" aria-label="Technologies"><li>Rust</li><li>Graph</li><li>Code analysis</li></ul></div></a>
+        <a class="project-card reveal" href="https://github.com/Nonbangkok/Rubix" target="_blank" rel="noopener noreferrer"><span class="project-index">02</span><div><p class="project-topline">AI / WEB <span>↗</span></p><h3>Rubix</h3><p>An AI-powered speedcubing timer with scramble visualization and focused training tools.</p><ul class="tags" aria-label="Technologies"><li>TypeScript</li><li>AI</li><li>Speedcubing</li></ul></div></a>
+        <a class="project-card reveal" href="https://github.com/Nonbangkok/OJ" target="_blank" rel="noopener noreferrer"><span class="project-index">03</span><div><p class="project-topline">PLATFORM / GRADER <span>↗</span></p><h3>OJ</h3><p>An online judge and grading platform for running, evaluating, and managing programming problems.</p><ul class="tags" aria-label="Technologies"><li>TypeScript</li><li>C++</li><li>Online judge</li></ul></div></a>
+        <a class="project-card reveal" href="https://github.com/Nonbangkok/Panos" target="_blank" rel="noopener noreferrer"><span class="project-index">04</span><div><p class="project-topline">SYSTEMS / CLI <span>↗</span></p><h3>Panos</h3><p>A universal file organizer that brings order to messy directories through a fast command-line workflow.</p><ul class="tags" aria-label="Technologies"><li>Rust</li><li>CLI</li><li>File systems</li></ul></div></a>
+        <a class="project-card reveal" href="https://github.com/Nonbangkok/Zekr" target="_blank" rel="noopener noreferrer"><span class="project-index">05</span><div><p class="project-topline">LOCAL-FIRST / TUI <span>↗</span></p><h3>Zekr</h3><p>A local-first terminal search engine designed for fast retrieval without sending your files elsewhere.</p><ul class="tags" aria-label="Technologies"><li>Go</li><li>TUI</li><li>Local-first</li></ul></div></a>
+        <a class="project-card more reveal" href="https://github.com/Nonbangkok?tab=repositories" target="_blank" rel="noopener noreferrer"><div><p class="project-topline">MORE EXPERIMENTS <span>↗</span></p><h3>Browse all repositories</h3><p>Competitive programming, AI notebooks, web tools, games, and everything still in progress.</p></div></a>
+      </div>
+    </section>
+
+    <section class="section section-ruled" id="experience" aria-labelledby="experience-title"><div class="shell-width">
+      <div class="section-heading reveal"><div><p class="command-line"><span class="prompt">$</span> tail -n 5 <span class="path">experience.log</span></p><h2 id="experience-title">Competitive roots.</h2></div><p>Algorithmic thinking shaped how I approach engineering: break the problem down, test assumptions, and keep iterating.</p></div>
+      <ol class="experience-list">
+        <li class="experience-row reveal"><span class="experience-date">2026</span><div><h3>ICPC Thailand National Contest</h3><p>Participant</p></div><span class="log-state">PARTICIPATED</span></li>
+        <li class="experience-row reveal"><span class="experience-date">2023–24</span><div><h3>Bangmod Hackathon</h3><p>Qualified among the top 36 teams in both 2023 and 2024.</p></div><span class="log-state">TOP 36</span></li>
+        <li class="experience-row reveal"><span class="experience-date">CAMP 02</span><div><h3>POSN Computer Olympiad Camp 2</h3><p>Teaching Assistant · Walailak University</p></div><span class="log-state">TA</span></li>
+        <li class="experience-row reveal"><span class="experience-date">CAMP 01</span><div><h3>POSN Computer Olympiad Camp 1</h3><p>Teaching Assistant</p></div><span class="log-state">TA</span></li>
+        <li class="experience-row reveal"><span class="experience-date">TOI 20·21</span><div><h3>Thailand Olympiad in Informatics</h3><p>Bronze Medalist</p></div><span class="log-state">BRONZE</span></li>
+      </ol>
+    </div></section>
+
+    <section class="section shell-width" id="education" aria-labelledby="education-title">
+      <div class="section-heading reveal"><div><p class="command-line"><span class="prompt">$</span> cat <span class="path">education.json</span></p><h2 id="education-title">Where I'm learning.</h2></div></div>
+      <div class="education-grid">
+        <article class="education-card reveal"><span class="education-period">2026 — PRESENT</span><span class="json-bracket" aria-hidden="true">{</span><dl><div><dt>institution</dt><dd>Chulalongkorn University</dd></div><div><dt>program</dt><dd>Bachelor of Engineering</dd></div><div><dt>field</dt><dd>Computer Engineering</dd></div></dl><span class="json-bracket close" aria-hidden="true">}</span></article>
+        <article class="education-card reveal"><span class="education-period">2019 — 2025</span><span class="json-bracket" aria-hidden="true">{</span><dl><div><dt>institution</dt><dd>Benjamarachutit School</dd></div><div><dt>level</dt><dd>High School</dd></div><div><dt>foundation</dt><dd>Algorithms & problem solving</dd></div></dl><span class="json-bracket close" aria-hidden="true">}</span></article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title"><div class="shell-width contact-grid">
+      <div class="contact-copy reveal"><p class="command-line"><span class="prompt">$</span> ./contact.sh <span class="path">--say-hello</span></p><h2 id="contact-title">Let's build something interesting.</h2><p>Have a thoughtful idea, a hard problem, or just want to talk about software? My inbox is open.</p><a class="email-link" href="mailto:nonbangkokgamer@gmail.com">nonbangkokgamer@gmail.com <span aria-hidden="true">↗</span></a></div>
+      <div class="social-terminal reveal"><div class="terminal-chrome" aria-hidden="true"><i class="dot red"></i><i class="dot yellow"></i><i class="dot green"></i><span>socials.sh</span></div><div class="social-links"><a href="https://github.com/Nonbangkok" target="_blank" rel="noopener noreferrer"><span>01</span>GitHub<strong>↗</strong></a><a href="https://www.linkedin.com/in/kittitouch-thipmontha-262696420/" target="_blank" rel="noopener noreferrer"><span>02</span>LinkedIn<strong>↗</strong></a><a href="https://www.instagram.com/nonbangkokth" target="_blank" rel="noopener noreferrer"><span>03</span>Instagram<strong>↗</strong></a><a href="https://discord.com/users/Nonbangkok" target="_blank" rel="noopener noreferrer"><span>04</span>Discord<strong>↗</strong></a></div></div>
+    </div></section>
+  </main>
+
+  <aside class="music-dock" aria-label="Background music player">
+    <button class="music-button" type="button" data-youtube-id="fvAXHczp2lU" aria-pressed="false" aria-controls="music-player"><span class="music-icon" aria-hidden="true">▶</span><span class="music-label">play background_music</span></button>
+    <div class="music-player" id="music-player" aria-hidden="true" hidden></div>
+    <p class="music-fallback" hidden>Player unavailable. <a href="https://www.youtube.com/watch?v=fvAXHczp2lU" target="_blank" rel="noopener noreferrer">Open on YouTube</a>.</p>
+  </aside>
+
+  <footer class="site-footer"><div class="shell-width footer-inner"><p><span class="prompt">nonbangkok@lab</span><span class="path">:~</span>$ <span class="cursor" aria-hidden="true"></span></p><p>Built with HTML, CSS, JavaScript & curiosity.</p></div></footer>
 </body>
 </html>
